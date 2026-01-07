@@ -24,7 +24,8 @@ import com.android.quicksearchbox.SuggestionExtras
 
 abstract class AbstractGoogleSourceResult(source: Source, userQuery: String) : SourceResult {
   private val mSource: Source
-  override val userQuery: String = userQuery
+  @Suppress("MUST_BE_INITIALIZED_OR_FINAL_OR_ABSTRACT_WARNING")
+  override val userQuery: String
   override var position = 0
   abstract override val count: Int
   abstract override val suggestionQuery: String?
@@ -89,5 +90,6 @@ abstract class AbstractGoogleSourceResult(source: Source, userQuery: String) : S
 
   init {
     mSource = source
+    this.userQuery = userQuery
   }
 }
