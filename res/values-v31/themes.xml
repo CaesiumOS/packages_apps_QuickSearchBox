@@ -16,7 +16,7 @@
 
 <resources>
 
-    <style name="Theme.QuickSearchBox" parent="@style/Theme.Material3.DynamicColors.DayNight">
+    <style name="Theme.QuickSearchBox" parent="@style/Theme.Material3Expressive.DynamicColors.DayNight">
     </style>
 
     <style name="Theme.QuickSearchBox.Search" parent="@style/Theme.QuickSearchBox">
@@ -28,7 +28,7 @@
     <style name="Theme.QuickSearchBox.SearchWidgetConfig" parent="@style/Theme.Material3.DayNight.Dialog">
     </style>
 
-    <style name="Theme.SelectSearchSource" parent="@style/Theme.Material3.DynamicColors.DayNight.NoActionBar">
+    <style name="Theme.SelectSearchSource" parent="@style/Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
         <item name="android:windowSoftInputMode">stateUnchanged|adjustResize</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
         <item name="android:windowFrame">@null</item>
